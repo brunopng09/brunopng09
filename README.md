@@ -1,6 +1,6 @@
 # Bruno Costa Scuciato
 
-Engenharia de Software na FIAP (5º semestre a partir de jan/2027) ·
+Engenharia de Software na FIAP (5º semestre) ·
 Estagiário de TI na FIAP desde jan/2026 · Guarulhos, SP
 
 Foco atual: montar portfólio para entrar em **IA, cibersegurança ou redes**.
